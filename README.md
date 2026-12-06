@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Kinimod9 — Developer and student" width="100%">
 
 <p>
-  <img src="./assets/stack.svg" alt="Java, C#, C++, Python, PowerShell, Node.js, Windows, Linux, Git" width="100%">
+  <img src="./assets/stack-java.svg" alt="Java" width="72" height="26">&nbsp;&nbsp;<img src="./assets/stack-csharp.svg" alt="C#" width="62" height="26">&nbsp;&nbsp;<img src="./assets/stack-cpp.svg" alt="C++" width="70" height="26">&nbsp;&nbsp;<img src="./assets/stack-python.svg" alt="Python" width="86" height="26">&nbsp;&nbsp;<img src="./assets/stack-powershell.svg" alt="PowerShell" width="110" height="26">&nbsp;&nbsp;<img src="./assets/stack-nodejs.svg" alt="Node.js" width="90" height="26">&nbsp;&nbsp;<img src="./assets/stack-windows.svg" alt="Windows" width="98" height="26">&nbsp;&nbsp;<img src="./assets/stack-linux.svg" alt="Linux" width="76" height="26">&nbsp;&nbsp;<img src="./assets/stack-git.svg" alt="Git" width="62" height="26">
 </p>
 
 </div>
