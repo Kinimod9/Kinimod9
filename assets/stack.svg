@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 30" width="880" height="30" role="img" aria-label="Tech stack: Java, C#, C++, Python, PowerShell, Node.js, Windows, Linux, Git">
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">
+    <!-- Java -->
+    <rect x="73" y="2" width="64" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="87" cy="15" r="3" fill="#f0883e"/>
+    <text x="96" y="19" fill="#e6edf3">Java</text>
+
+    <!-- C# -->
+    <rect x="147" y="2" width="54" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="161" cy="15" r="3" fill="#3fb950"/>
+    <text x="170" y="19" fill="#e6edf3">C#</text>
+
+    <!-- C++ -->
+    <rect x="211" y="2" width="62" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="225" cy="15" r="3" fill="#58a6ff"/>
+    <text x="234" y="19" fill="#e6edf3">C++</text>
+
+    <!-- Python -->
+    <rect x="283" y="2" width="78" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="297" cy="15" r="3" fill="#388bfd"/>
+    <text x="306" y="19" fill="#e6edf3">Python</text>
+
+    <!-- PowerShell -->
+    <rect x="371" y="2" width="102" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="385" cy="15" r="3" fill="#79c0ff"/>
+    <text x="394" y="19" fill="#e6edf3">PowerShell</text>
+
+    <!-- Node.js -->
+    <rect x="483" y="2" width="82" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="497" cy="15" r="3" fill="#3fb950"/>
+    <text x="506" y="19" fill="#e6edf3">Node.js</text>
+
+    <!-- Windows -->
+    <rect x="575" y="2" width="90" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="589" cy="15" r="3" fill="#58a6ff"/>
+    <text x="598" y="19" fill="#c9d1d9">Windows</text>
+
+    <!-- Linux -->
+    <rect x="675" y="2" width="68" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="689" cy="15" r="3" fill="#d29922"/>
+    <text x="698" y="19" fill="#c9d1d9">Linux</text>
+
+    <!-- Git -->
+    <rect x="753" y="2" width="54" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="767" cy="15" r="3" fill="#f85149"/>
+    <text x="776" y="19" fill="#c9d1d9">Git</text>
+  </g>
+</svg>
