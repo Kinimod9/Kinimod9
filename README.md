@@ -17,7 +17,7 @@
 | **[agy-auto-title](https://github.com/Kinimod9/agy-auto-title)** | `Node.js · CLI` | Dynamic terminal window and tab titles for Google Antigravity CLI (`agy`) with live state emojis, 4-tier topic detection, and the `rename-terminal` skill. |
 | **[HP-ENVY-5030-Win11-USB-Fix](https://github.com/Kinimod9/HP-ENVY-5030-Win11-USB-Fix)** | `PowerShell` | Resolves Windows 10/11 IPP-over-USB driver hijacking for HP ENVY 5030 / 5000 series printers, restoring official HP PCL-3, WIA scanner, and REST communication. |
 | **[ArduPilot / ArduSub](https://github.com/ArduPilot/ardupilot/pull/35162)** | `C++ · Linux HAL` | Fixing UDP MAVLink RX ring-buffer wrap truncation in `AP_HAL_Linux::UDPDevice` (`SocketAPM_native::recv_iov()` / `recvmsg()`) on BlueROV2 / Navigator (BlueOS). |
-| **[rov-steuerung](https://github.com/Kinimod9/rov-steuerung)** | `Python · GTK 4` | Keyboard control for a BlueROV2 in Blue Robotics Cockpit via a virtual Xbox 360 gamepad (`uinput`) with smooth axis ramping, speed levels, dead man's switch, and emergency stop. |
+| **[rov-anzeige](https://github.com/Kinimod9/rov-anzeige)** | `Python · GTK 4` | Topside panel for a BlueROV2 next to Blue Robotics Cockpit: live vehicle-state tiles, arm/disarm with a pre-arm check, in-window shutdown with a battery reminder, plus keyboard driving and a Bluetooth gamepad translator via a virtual Xbox 360 gamepad (`uinput`). |
 | **[JWNS](https://github.com/Kinimod9/JWNS)** | `Java` | Java projects and programming exercises. |
 
 ## About Me
